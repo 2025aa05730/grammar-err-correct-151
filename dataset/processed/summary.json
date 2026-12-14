@@ -1,0 +1,21 @@
+{
+  "group": "Group 151",
+  "raw_file": "dataset\\raw\\C4_200M.tsv-00000-of-00010",
+  "rows_scanned": 250000,
+  "total_kept": 6304,
+  "per_category_cap": 1000,
+  "counts_by_category": {
+    "Subject-verb agreement": 1000,
+    "Verb tense and aspect": 1000,
+    "Article and determiner errors": 1000,
+    "Preposition errors": 1000,
+    "Pronoun agreement": 1000,
+    "Incorrect word order": 304,
+    "Singular and plural noun errors": 1000
+  },
+  "split_counts": {
+    "train": 4467,
+    "val": 932,
+    "test": 905
+  }
+}

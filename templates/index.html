@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Group 151 – Grammar & Spell Checker</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <span class="badge">BITS Pilani M.Tech • Group 151</span>
+        <h1>Grammar Error Detection &amp; Correction</h1>
+        <p class="subtitle">Custom SymSpell spelling + spaCy &amp; rule-based grammar engine</p>
+      </div>
+      <div id="health-pill" class="health-pill">Checking API...</div>
+    </header>
+
+    <section class="card">
+      <div class="toolbar">
+        <label for="input-text" class="label">Input Text</label>
+        <div class="sample-buttons">
+          <button type="button" class="btn-chip" data-sample="She go to college every day. I recieved the documant.">Sample 1: SV + Spelling</button>
+          <button type="button" class="btn-chip" data-sample="She always is late. Each student forgot their book.">Sample 2: Word Order + Pronoun</button>
+          <button type="button" class="btn-chip" data-sample="The students completed their assignments.">Sample 3: Valid Text</button>
+        </div>
+      </div>
+
+      <textarea id="input-text" rows="5" placeholder="Type or paste English sentences here..."></textarea>
+
+      <div class="controls-row">
+        <div class="mode-group">
+          <label for="mode-select" class="label">Mode:</label>
+          <select id="mode-select" class="mode-select">
+            <option value="both" selected>Grammar + Spell Check</option>
+            <option value="grammar">Grammar Only</option>
+            <option value="spell">Spell Check Only</option>
+          </select>
+        </div>
+
+        <div class="actions">
+          <button id="btn-check" type="button" class="btn btn-secondary">Detect Issues</button>
+          <button id="btn-correct" type="button" class="btn btn-primary">Check Grammar</button>
+          <button id="btn-clear" type="button" class="btn btn-ghost">Clear</button>
+        </div>
+      </div>
+
+      <div id="error-banner" class="error-banner hidden"></div>
+    </section>
+
+    <section id="summary-section" class="card hidden">
+      <div class="summary-header">
+        <h2>Analysis Summary</h2>
+        <button id="btn-copy" type="button" class="btn btn-small hidden">Copy Corrected Text</button>
+      </div>
+
+      <div class="metrics">
+        <div class="metric">
+          <span class="metric-label">Sentences</span>
+          <span id="m-sentences" class="metric-value">0</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Spelling Issues</span>
+          <span id="m-spelling" class="metric-value">0</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Grammar Issues</span>
+          <span id="m-grammar" class="metric-value">0</span>
+        </div>
+      </div>
+
+      <div class="categories-wrap">
+        <span class="label">Detected Categories:</span>
+        <div id="categories-list" class="tags"></div>
+      </div>
+
+      <div id="corrected-box" class="corrected-box hidden">
+        <div class="label">Corrected Text</div>
+        <p id="corrected-output" class="corrected-text"></p>
+      </div>
+    </section>
+
+    <section id="details-section" class="card hidden">
+      <h2>Sentence-by-Sentence Breakdown &amp; Explanations</h2>
+      <div id="sentences-container" class="sentences-list"></div>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2982 @@
+{
+  "group": "Group 151",
+  "curated_cases_passed": 82,
+  "curated_cases_total": 90,
+  "benchmark_source": "benchmark/heldout_90_benchmark.json",
+  "heldout_90_benchmark": {
+    "total": 90,
+    "mode_summary": {
+      "both": {
+        "total": 90,
+        "precision": 0.9636,
+        "recall": 0.8833,
+        "f0_5": 0.9464,
+        "gleu": 0.9624,
+        "exact_match_count": 82,
+        "exact_match_rate": 0.9111,
+        "detection_accuracy": 0.9444,
+        "token_overlap_preservation_rate": 1.0,
+        "overcorrection_rate": 0.0,
+        "overcorrection_count": "0/40",
+        "sentence_confusion_matrix": {
+          "TP": 45,
+          "FP": 0,
+          "TN": 40,
+          "FN": 5
+        },
+        "mean_latency_ms": 8.69
+      },
+      "grammar": {
+        "total": 90,
+        "precision": 0.9592,
+        "recall": 0.7833,
+        "f0_5": 0.918,
+        "gleu": 0.9386,
+        "exact_match_count": 78,
+        "exact_match_rate": 0.8667,
+        "detection_accuracy": 0.9222,
+        "token_overlap_preservation_rate": 0.9778,
+        "overcorrection_rate": 0.0,
+        "overcorrection_count": "0/40",
+        "sentence_confusion_matrix": {
+          "TP": 43,
+          "FP": 0,
+          "TN": 40,
+          "FN": 7
+        },
+        "mean_latency_ms": 7.94
+      },
+      "spell": {
+        "total": 90,
+        "precision": 0.625,
+        "recall": 0.0833,
+        "f0_5": 0.2717,
+        "gleu": 0.785,
+        "exact_match_count": 42,
+        "exact_match_rate": 0.4667,
+        "detection_accuracy": 0.5444,
+        "token_overlap_preservation_rate": 0.9889,
+        "overcorrection_rate": 0.0,
+        "overcorrection_count": "0/40",
+        "sentence_confusion_matrix": {
+          "TP": 9,
+          "FP": 0,
+          "TN": 40,
+          "FN": 41
+        },
+        "mean_latency_ms": 0.04
+      }
+    },
+    "per_category": {
+      "Article and determiner errors": {
+        "total": 7,
+        "detection_correct": 6,
+        "correction_correct": 6,
+        "correction_accuracy": 0.8571,
+        "token_overlap_preservation": 7
+      },
+      "Correct control": {
+        "total": 40,
+        "detection_correct": 40,
+        "correction_correct": 40,
+        "correction_accuracy": 1.0,
+        "token_overlap_preservation": 40
+      },
+      "Incorrect word order": {
+        "total": 5,
+        "detection_correct": 5,
+        "correction_correct": 4,
+        "correction_accuracy": 0.8,
+        "token_overlap_preservation": 5
+      },
+      "Preposition errors": {
+        "total": 7,
+        "detection_correct": 7,
+        "correction_correct": 7,
+        "correction_accuracy": 1.0,
+        "token_overlap_preservation": 7
+      },
+      "Pronoun agreement": {
+        "total": 5,
+        "detection_correct": 5,
+        "correction_correct": 5,
+        "correction_accuracy": 1.0,
+        "token_overlap_preservation": 5
+      },
+      "Singular and plural noun errors": {
+        "total": 5,
+        "detection_correct": 5,
+        "correction_correct": 5,
+        "correction_accuracy": 1.0,
+        "token_overlap_preservation": 5
+      },
+      "Spelling and combined errors": {
+        "total": 7,
+        "detection_correct": 7,
+        "correction_correct": 5,
+        "correction_accuracy": 0.7143,
+        "token_overlap_preservation": 7
+      },
+      "Subject-verb agreement": {
+        "total": 7,
+        "detection_correct": 5,
+        "correction_correct": 5,
+        "correction_accuracy": 0.7143,
+        "token_overlap_preservation": 7
+      },
+      "Verb tense and aspect": {
+        "total": 7,
+        "detection_correct": 5,
+        "correction_correct": 5,
+        "correction_accuracy": 0.7143,
+        "token_overlap_preservation": 7
+      }
+    },
+    "overcorrected_examples": [],
+    "records": {
+      "both": [
+        {
+          "original": "The professor explain the concept clearly.",
+          "expected": "The professor explains the concept clearly.",
+          "actual": "The professor explain the concept clearly.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Both drafts was submitted before midnight.",
+          "expected": "Both drafts were submitted before midnight.",
+          "actual": "Both drafts was submitted before midnight.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Every reviewer have commented on the draft.",
+          "expected": "Every reviewer has commented on the draft.",
+          "actual": "Every reviewer has commented on the draft.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The findings from the trial is conclusive.",
+          "expected": "The findings from the trial are conclusive.",
+          "actual": "The findings from the trial are conclusive.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She do not cache intermediate tensors.",
+          "expected": "She does not cache intermediate tensors.",
+          "actual": "She does not cache intermediate tensors.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They was benchmarking latency on CPU.",
+          "expected": "They were benchmarking latency on CPU.",
+          "actual": "They were benchmarking latency on CPU.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Each candidate have completed the registration.",
+          "expected": "Each candidate has completed the registration.",
+          "actual": "Each candidate has completed the registration.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We have seen the demo yesterday.",
+          "expected": "We saw the demo yesterday.",
+          "actual": "We saw the demo yesterday.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He has gone to Pune last week.",
+          "expected": "He went to Pune last week.",
+          "actual": "He went to Pune last week.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They have done the baseline earlier.",
+          "expected": "They did the baseline earlier.",
+          "actual": "They did the baseline earlier.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She has written the abstract in 2022.",
+          "expected": "She wrote the abstract in 2022.",
+          "actual": "She has written the abstract in 2022.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "I have taken the notes last night.",
+          "expected": "I took the notes last night.",
+          "actual": "I took the notes last night.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He has eaten breakfast two hours ago.",
+          "expected": "He ate breakfast two hours ago.",
+          "actual": "He ate breakfast two hours ago.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They have given feedback previously.",
+          "expected": "They gave feedback previously.",
+          "actual": "They have given feedback previously.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She enrolled in an university course.",
+          "expected": "She enrolled in a university course.",
+          "actual": "She enrolled in a university course.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He packed a orange for the trip.",
+          "expected": "He packed an orange for the trip.",
+          "actual": "He packed an orange for the trip.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "It was an unique dataset split.",
+          "expected": "It was a unique dataset split.",
+          "actual": "It was a unique dataset split.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She works as a engineer in Bengaluru.",
+          "expected": "She works as an engineer in Bengaluru.",
+          "actual": "She works as an engineer in Bengaluru.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They built an useful evaluation script.",
+          "expected": "They built a useful evaluation script.",
+          "actual": "They built a useful evaluation script.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He is a honest mentor to students.",
+          "expected": "He is an honest mentor to students.",
+          "actual": "He is a honest mentor to students.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We attended an European conference.",
+          "expected": "We attended a European conference.",
+          "actual": "We attended a European conference.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They are interested on speech recognition.",
+          "expected": "They are interested in speech recognition.",
+          "actual": "They are interested in speech recognition.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She is good in debugging pipelines.",
+          "expected": "She is good at debugging pipelines.",
+          "actual": "She is good at debugging pipelines.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Latency depends of input length.",
+          "expected": "Latency depends on input length.",
+          "actual": "Latency depends on input length.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The team discussed about the rubric.",
+          "expected": "The team discussed the rubric.",
+          "actual": "The team discussed the rubric.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They entered into the server room.",
+          "expected": "They entered the server room.",
+          "actual": "They entered the server room.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He is married with a physician.",
+          "expected": "He is married to a physician.",
+          "actual": "He is married to a physician.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "This metric is different than GLEU.",
+          "expected": "This metric is different from GLEU.",
+          "actual": "This metric is different from GLEU.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Him submitted the lab report early.",
+          "expected": "He submitted the lab report early.",
+          "actual": "He submitted the lab report early.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Her is validating the JSON schema.",
+          "expected": "She is validating the JSON schema.",
+          "actual": "She is validating the JSON schema.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Them are deploying the Flask service.",
+          "expected": "They are deploying the Flask service.",
+          "actual": "They are deploying the Flask service.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Me am checking the error logs.",
+          "expected": "I am checking the error logs.",
+          "actual": "I am checking the error logs.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Us were preparing the final slides.",
+          "expected": "We were preparing the final slides.",
+          "actual": "We were preparing the final slides.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He always is early for standups.",
+          "expected": "He is always early for standups.",
+          "actual": "He is always early for standup.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They often are available on weekends.",
+          "expected": "They are often available on weekends.",
+          "actual": "They are often available on weekends.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She never was late to reviews.",
+          "expected": "She was never late to reviews.",
+          "actual": "She was never late to reviews.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "I sometimes am doubtful about edge cases.",
+          "expected": "I am sometimes doubtful about edge cases.",
+          "actual": "I am sometimes doubtful about edge cases.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We rarely are blocked by memory.",
+          "expected": "We are rarely blocked by memory.",
+          "actual": "We are rarely blocked by memory.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She annotated two sentence before noon.",
+          "expected": "She annotated two sentences before noon.",
+          "actual": "She annotated two sentences before noon.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "There are several bug in the parser.",
+          "expected": "There are several bugs in the parser.",
+          "actual": "There are several bugs in the parser.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He wrote three script for testing.",
+          "expected": "He wrote three scripts for testing.",
+          "actual": "He wrote three scripts for testing.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Many candidate pass on the first try.",
+          "expected": "Many candidates pass on the first try.",
+          "actual": "Many candidates pass on the first try.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Few student skip the lab sessions.",
+          "expected": "Few students skip the lab sessions.",
+          "actual": "Few students skip the lab sessions.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We recieved the final documant.",
+          "expected": "We received the final document.",
+          "actual": "We received the final document.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He recieved two book yesterday.",
+          "expected": "He received two books yesterday.",
+          "actual": "He received two books yesterday.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The algoritm acheived strong precision.",
+          "expected": "The algorithm achieved strong precision.",
+          "actual": "The algorithm achieved strong precision.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She go to college and recieved the form.",
+          "expected": "She goes to college and received the form.",
+          "actual": "She goes to college and received the form.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They was reviewing the datset yesterday.",
+          "expected": "They were reviewing the dataset yesterday.",
+          "actual": "They were reviewing the datset yesterday.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He is interested on grammer checks.",
+          "expected": "He is interested in grammar checks.",
+          "actual": "He is interested in grammar checks.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She always is carefull with diffs.",
+          "expected": "She is always careful with diffs.",
+          "actual": "She is always carefully with diffs.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The students completed their assignments.",
+          "expected": "The students completed their assignments.",
+          "actual": "The students completed their assignments.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "BITS Pilani and Prayogshala support NLP research.",
+          "expected": "BITS Pilani and Prayogshala support NLP research.",
+          "actual": "BITS Pilani and Prayogshala support NLP research.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She goes to college every day.",
+          "expected": "She goes to college every day.",
+          "actual": "She goes to college every day.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They were playing cricket in the evening.",
+          "expected": "They were playing cricket in the evening.",
+          "actual": "They were playing cricket in the evening.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "I received the document yesterday morning.",
+          "expected": "I received the document yesterday morning.",
+          "actual": "I received the document yesterday morning.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He bought a university textbook from the store.",
+          "expected": "He bought a university textbook from the store.",
+          "actual": "He bought a university textbook from the store.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She ate an apple during the break.",
+          "expected": "She ate an apple during the break.",
+          "actual": "She ate an apple during the break.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We are interested in natural language processing.",
+          "expected": "We are interested in natural language processing.",
+          "actual": "We are interested in natural language processing.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The committee discussed the proposal thoroughly.",
+          "expected": "The committee discussed the proposal thoroughly.",
+          "actual": "The committee discussed the proposal thoroughly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Each student submitted their project report on time.",
+          "expected": "Each student submitted their project report on time.",
+          "actual": "Each student submitted their project report on time.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She is always punctual for morning lectures.",
+          "expected": "She is always punctual for morning lectures.",
+          "actual": "She is always punctual for morning lectures.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Three researchers published their findings last year.",
+          "expected": "Three researchers published their findings last year.",
+          "actual": "Three researchers published their findings last year.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Python runs efficiently on local CPU hardware.",
+          "expected": "Python runs efficiently on local CPU hardware.",
+          "actual": "Python runs efficiently on local CPU hardware.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Dr. Sharma visited New Delhi for the symposium.",
+          "expected": "Dr. Sharma visited New Delhi for the symposium.",
+          "actual": "Dr. Sharma visited New Delhi for the symposium.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Well-known benchmarks evaluate precision and recall.",
+          "expected": "Well-known benchmarks evaluate precision and recall.",
+          "actual": "Well-known benchmarks evaluate precision and recall.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Our Flask API validates incoming JSON payloads cleanly.",
+          "expected": "Our Flask API validates incoming JSON payloads cleanly.",
+          "actual": "Our Flask API validates incoming JSON payloads cleanly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The model preserved every proper noun in the paragraph.",
+          "expected": "The model preserved every proper noun in the paragraph.",
+          "actual": "The model preserved every proper noun in the paragraph.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Neither the server nor the client reported any errors.",
+          "expected": "Neither the server nor the client reported any errors.",
+          "actual": "Neither the server nor the client reported any errors.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Careful preprocessing improves downstream evaluation reliability.",
+          "expected": "Careful preprocessing improves downstream evaluation reliability.",
+          "actual": "Careful preprocessing improves downstream evaluation reliability.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "All forty-one automated tests passed without errors.",
+          "expected": "All forty-one automated tests passed without errors.",
+          "actual": "All forty-one automated tests passed without errors.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Prof. Rao and Dr. Mehta reviewed the evaluation metrics.",
+          "expected": "Prof. Rao and Dr. Mehta reviewed the evaluation metrics.",
+          "actual": "Prof. Rao and Dr. Mehta reviewed the evaluation metrics.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Mr. Verma and Ms. Nair tested the /correct endpoint.",
+          "expected": "Mr. Verma and Ms. Nair tested the /correct endpoint.",
+          "actual": "Mr. Verma and Ms. Nair tested the /correct endpoint.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "SymSpell and spaCy execute deterministically on Windows CPU.",
+          "expected": "SymSpell and spaCy execute deterministically on Windows CPU.",
+          "actual": "SymSpell and spaCy execute deterministically on Windows CPU.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "NLTK tokenizes sentences while preserving trailing punctuation.",
+          "expected": "NLTK tokenizes sentences while preserving trailing punctuation.",
+          "actual": "NLTK tokenizes sentences while preserving trailing punctuation.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Anyone who finishes early can review the test logs.",
+          "expected": "Anyone who finishes early can review the test logs.",
+          "actual": "Anyone who finishes early can review the test logs.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Someone left their notebook on the seminar table.",
+          "expected": "Someone left their notebook on the seminar table.",
+          "actual": "Someone left their notebook on the seminar table.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Whoever wrote the parser handled edge cases carefully.",
+          "expected": "Whoever wrote the parser handled edge cases carefully.",
+          "actual": "Whoever wrote the parser handled edge cases carefully.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Had we known earlier, we would have profiled memory.",
+          "expected": "Had we known earlier, we would have profiled memory.",
+          "actual": "Had we known earlier, we would have profiled memory.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Not only did the API respond quickly, but it also returned valid JSON.",
+          "expected": "Not only did the API respond quickly, but it also returned valid JSON.",
+          "actual": "Not only did the API respond quickly, but it also returned valid JSON.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Only after inspecting the diffs did we spot the span offset.",
+          "expected": "Only after inspecting the diffs did we spot the span offset.",
+          "actual": "Only after inspecting the diffs did we spot the span offset.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The team in Hyderabad shared their benchmark results yesterday.",
+          "expected": "The team in Hyderabad shared their benchmark results yesterday.",
+          "actual": "The team in Hyderabad shared their benchmark results yesterday.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Both Ananya and Rohan verified the JSON response schema.",
+          "expected": "Both Ananya and Rohan verified the JSON response schema.",
+          "actual": "Both Ananya and Rohan verified the JSON response schema.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "U.S. and Indian researchers compared GLEU scores across splits.",
+          "expected": "U.S. and Indian researchers compared GLEU scores across splits.",
+          "actual": "U.S. and Indian researchers compared GLEU scores across splits.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Our team uses spaCy, NLTK, and Flask for local prototyping.",
+          "expected": "Our team uses spaCy, NLTK, and Flask for local prototyping.",
+          "actual": "Our team uses spaCy, NLTK, and Flask for local prototyping.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The documentation explains offline T5 benchmarking clearly.",
+          "expected": "The documentation explains offline T5 benchmarking clearly.",
+          "actual": "The documentation explains offline T5 benchmarking clearly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Inline diff tags highlight insertions and deletions cleanly.",
+          "expected": "Inline diff tags highlight insertions and deletions cleanly.",
+          "actual": "Inline diff tags highlight insertions and deletions cleanly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Every valid sentence should remain unchanged during inference.",
+          "expected": "Every valid sentence should remain unchanged during inference.",
+          "actual": "Every valid sentence should remain unchanged during inference.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Clear explanations help learners understand grammatical rules.",
+          "expected": "Clear explanations help learners understand grammatical rules.",
+          "actual": "Clear explanations help learners understand grammatical rules.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Structured JSON responses simplify frontend state updates.",
+          "expected": "Structured JSON responses simplify frontend state updates.",
+          "actual": "Structured JSON responses simplify frontend state updates.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Deterministic rules make unit testing repeatable across machines.",
+          "expected": "Deterministic rules make unit testing repeatable across machines.",
+          "actual": "Deterministic rules make unit testing repeatable across machines.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        }
+      ],
+      "grammar": [
+        {
+          "original": "The professor explain the concept clearly.",
+          "expected": "The professor explains the concept clearly.",
+          "actual": "The professor explain the concept clearly.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Both drafts was submitted before midnight.",
+          "expected": "Both drafts were submitted before midnight.",
+          "actual": "Both drafts was submitted before midnight.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Every reviewer have commented on the draft.",
+          "expected": "Every reviewer has commented on the draft.",
+          "actual": "Every reviewer has commented on the draft.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The findings from the trial is conclusive.",
+          "expected": "The findings from the trial are conclusive.",
+          "actual": "The findings from the trial are conclusive.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She do not cache intermediate tensors.",
+          "expected": "She does not cache intermediate tensors.",
+          "actual": "She does not cache intermediate tensors.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They was benchmarking latency on CPU.",
+          "expected": "They were benchmarking latency on CPU.",
+          "actual": "They were benchmarking latency on CPU.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Each candidate have completed the registration.",
+          "expected": "Each candidate has completed the registration.",
+          "actual": "Each candidate has completed the registration.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We have seen the demo yesterday.",
+          "expected": "We saw the demo yesterday.",
+          "actual": "We saw the demo yesterday.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He has gone to Pune last week.",
+          "expected": "He went to Pune last week.",
+          "actual": "He went to Pune last week.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They have done the baseline earlier.",
+          "expected": "They did the baseline earlier.",
+          "actual": "They did the baseline earlier.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She has written the abstract in 2022.",
+          "expected": "She wrote the abstract in 2022.",
+          "actual": "She has written the abstract in 2022.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "I have taken the notes last night.",
+          "expected": "I took the notes last night.",
+          "actual": "I took the notes last night.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He has eaten breakfast two hours ago.",
+          "expected": "He ate breakfast two hours ago.",
+          "actual": "He ate breakfast two hours ago.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They have given feedback previously.",
+          "expected": "They gave feedback previously.",
+          "actual": "They have given feedback previously.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She enrolled in an university course.",
+          "expected": "She enrolled in a university course.",
+          "actual": "She enrolled in a university course.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He packed a orange for the trip.",
+          "expected": "He packed an orange for the trip.",
+          "actual": "He packed an orange for the trip.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "It was an unique dataset split.",
+          "expected": "It was a unique dataset split.",
+          "actual": "It was a unique dataset split.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She works as a engineer in Bengaluru.",
+          "expected": "She works as an engineer in Bengaluru.",
+          "actual": "She works as an engineer in Bengaluru.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They built an useful evaluation script.",
+          "expected": "They built a useful evaluation script.",
+          "actual": "They built a useful evaluation script.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He is a honest mentor to students.",
+          "expected": "He is an honest mentor to students.",
+          "actual": "He is a honest mentor to students.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We attended an European conference.",
+          "expected": "We attended a European conference.",
+          "actual": "We attended a European conference.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They are interested on speech recognition.",
+          "expected": "They are interested in speech recognition.",
+          "actual": "They are interested in speech recognition.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She is good in debugging pipelines.",
+          "expected": "She is good at debugging pipelines.",
+          "actual": "She is good at debugging pipelines.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Latency depends of input length.",
+          "expected": "Latency depends on input length.",
+          "actual": "Latency depends on input length.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The team discussed about the rubric.",
+          "expected": "The team discussed the rubric.",
+          "actual": "The team discussed the rubric.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They entered into the server room.",
+          "expected": "They entered the server room.",
+          "actual": "They entered the server room.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He is married with a physician.",
+          "expected": "He is married to a physician.",
+          "actual": "He is married to a physician.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "This metric is different than GLEU.",
+          "expected": "This metric is different from GLEU.",
+          "actual": "This metric is different from GLEU.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Him submitted the lab report early.",
+          "expected": "He submitted the lab report early.",
+          "actual": "He submitted the lab report early.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Her is validating the JSON schema.",
+          "expected": "She is validating the JSON schema.",
+          "actual": "She is validating the JSON schema.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Them are deploying the Flask service.",
+          "expected": "They are deploying the Flask service.",
+          "actual": "They are deploying the Flask service.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Me am checking the error logs.",
+          "expected": "I am checking the error logs.",
+          "actual": "I am checking the error logs.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Us were preparing the final slides.",
+          "expected": "We were preparing the final slides.",
+          "actual": "We were preparing the final slides.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He always is early for standups.",
+          "expected": "He is always early for standups.",
+          "actual": "He is always early for standups.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They often are available on weekends.",
+          "expected": "They are often available on weekends.",
+          "actual": "They are often available on weekends.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She never was late to reviews.",
+          "expected": "She was never late to reviews.",
+          "actual": "She was never late to reviews.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "I sometimes am doubtful about edge cases.",
+          "expected": "I am sometimes doubtful about edge cases.",
+          "actual": "I am sometimes doubtful about edge cases.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We rarely are blocked by memory.",
+          "expected": "We are rarely blocked by memory.",
+          "actual": "We are rarely blocked by memory.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She annotated two sentence before noon.",
+          "expected": "She annotated two sentences before noon.",
+          "actual": "She annotated two sentences before noon.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "There are several bug in the parser.",
+          "expected": "There are several bugs in the parser.",
+          "actual": "There are several bugs in the parser.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He wrote three script for testing.",
+          "expected": "He wrote three scripts for testing.",
+          "actual": "He wrote three scripts for testing.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Many candidate pass on the first try.",
+          "expected": "Many candidates pass on the first try.",
+          "actual": "Many candidates pass on the first try.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Few student skip the lab sessions.",
+          "expected": "Few students skip the lab sessions.",
+          "actual": "Few students skip the lab sessions.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We recieved the final documant.",
+          "expected": "We received the final document.",
+          "actual": "We recieved the final documant.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": false
+        },
+        {
+          "original": "He recieved two book yesterday.",
+          "expected": "He received two books yesterday.",
+          "actual": "He recieved two books yesterday.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The algoritm acheived strong precision.",
+          "expected": "The algorithm achieved strong precision.",
+          "actual": "The algoritm acheived strong precision.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": false
+        },
+        {
+          "original": "She go to college and recieved the form.",
+          "expected": "She goes to college and received the form.",
+          "actual": "She goes to college and recieved the form.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They was reviewing the datset yesterday.",
+          "expected": "They were reviewing the dataset yesterday.",
+          "actual": "They were reviewing the datset yesterday.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He is interested on grammer checks.",
+          "expected": "He is interested in grammar checks.",
+          "actual": "He is interested in grammer checks.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She always is carefull with diffs.",
+          "expected": "She is always careful with diffs.",
+          "actual": "She is always carefull with diffs.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The students completed their assignments.",
+          "expected": "The students completed their assignments.",
+          "actual": "The students completed their assignments.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "BITS Pilani and Prayogshala support NLP research.",
+          "expected": "BITS Pilani and Prayogshala support NLP research.",
+          "actual": "BITS Pilani and Prayogshala support NLP research.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She goes to college every day.",
+          "expected": "She goes to college every day.",
+          "actual": "She goes to college every day.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They were playing cricket in the evening.",
+          "expected": "They were playing cricket in the evening.",
+          "actual": "They were playing cricket in the evening.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "I received the document yesterday morning.",
+          "expected": "I received the document yesterday morning.",
+          "actual": "I received the document yesterday morning.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He bought a university textbook from the store.",
+          "expected": "He bought a university textbook from the store.",
+          "actual": "He bought a university textbook from the store.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She ate an apple during the break.",
+          "expected": "She ate an apple during the break.",
+          "actual": "She ate an apple during the break.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We are interested in natural language processing.",
+          "expected": "We are interested in natural language processing.",
+          "actual": "We are interested in natural language processing.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The committee discussed the proposal thoroughly.",
+          "expected": "The committee discussed the proposal thoroughly.",
+          "actual": "The committee discussed the proposal thoroughly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Each student submitted their project report on time.",
+          "expected": "Each student submitted their project report on time.",
+          "actual": "Each student submitted their project report on time.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She is always punctual for morning lectures.",
+          "expected": "She is always punctual for morning lectures.",
+          "actual": "She is always punctual for morning lectures.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Three researchers published their findings last year.",
+          "expected": "Three researchers published their findings last year.",
+          "actual": "Three researchers published their findings last year.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Python runs efficiently on local CPU hardware.",
+          "expected": "Python runs efficiently on local CPU hardware.",
+          "actual": "Python runs efficiently on local CPU hardware.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Dr. Sharma visited New Delhi for the symposium.",
+          "expected": "Dr. Sharma visited New Delhi for the symposium.",
+          "actual": "Dr. Sharma visited New Delhi for the symposium.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Well-known benchmarks evaluate precision and recall.",
+          "expected": "Well-known benchmarks evaluate precision and recall.",
+          "actual": "Well-known benchmarks evaluate precision and recall.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Our Flask API validates incoming JSON payloads cleanly.",
+          "expected": "Our Flask API validates incoming JSON payloads cleanly.",
+          "actual": "Our Flask API validates incoming JSON payloads cleanly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The model preserved every proper noun in the paragraph.",
+          "expected": "The model preserved every proper noun in the paragraph.",
+          "actual": "The model preserved every proper noun in the paragraph.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Neither the server nor the client reported any errors.",
+          "expected": "Neither the server nor the client reported any errors.",
+          "actual": "Neither the server nor the client reported any errors.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Careful preprocessing improves downstream evaluation reliability.",
+          "expected": "Careful preprocessing improves downstream evaluation reliability.",
+          "actual": "Careful preprocessing improves downstream evaluation reliability.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "All forty-one automated tests passed without errors.",
+          "expected": "All forty-one automated tests passed without errors.",
+          "actual": "All forty-one automated tests passed without errors.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Prof. Rao and Dr. Mehta reviewed the evaluation metrics.",
+          "expected": "Prof. Rao and Dr. Mehta reviewed the evaluation metrics.",
+          "actual": "Prof. Rao and Dr. Mehta reviewed the evaluation metrics.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Mr. Verma and Ms. Nair tested the /correct endpoint.",
+          "expected": "Mr. Verma and Ms. Nair tested the /correct endpoint.",
+          "actual": "Mr. Verma and Ms. Nair tested the /correct endpoint.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "SymSpell and spaCy execute deterministically on Windows CPU.",
+          "expected": "SymSpell and spaCy execute deterministically on Windows CPU.",
+          "actual": "SymSpell and spaCy execute deterministically on Windows CPU.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "NLTK tokenizes sentences while preserving trailing punctuation.",
+          "expected": "NLTK tokenizes sentences while preserving trailing punctuation.",
+          "actual": "NLTK tokenizes sentences while preserving trailing punctuation.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Anyone who finishes early can review the test logs.",
+          "expected": "Anyone who finishes early can review the test logs.",
+          "actual": "Anyone who finishes early can review the test logs.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Someone left their notebook on the seminar table.",
+          "expected": "Someone left their notebook on the seminar table.",
+          "actual": "Someone left their notebook on the seminar table.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Whoever wrote the parser handled edge cases carefully.",
+          "expected": "Whoever wrote the parser handled edge cases carefully.",
+          "actual": "Whoever wrote the parser handled edge cases carefully.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Had we known earlier, we would have profiled memory.",
+          "expected": "Had we known earlier, we would have profiled memory.",
+          "actual": "Had we known earlier, we would have profiled memory.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Not only did the API respond quickly, but it also returned valid JSON.",
+          "expected": "Not only did the API respond quickly, but it also returned valid JSON.",
+          "actual": "Not only did the API respond quickly, but it also returned valid JSON.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Only after inspecting the diffs did we spot the span offset.",
+          "expected": "Only after inspecting the diffs did we spot the span offset.",
+          "actual": "Only after inspecting the diffs did we spot the span offset.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The team in Hyderabad shared their benchmark results yesterday.",
+          "expected": "The team in Hyderabad shared their benchmark results yesterday.",
+          "actual": "The team in Hyderabad shared their benchmark results yesterday.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Both Ananya and Rohan verified the JSON response schema.",
+          "expected": "Both Ananya and Rohan verified the JSON response schema.",
+          "actual": "Both Ananya and Rohan verified the JSON response schema.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "U.S. and Indian researchers compared GLEU scores across splits.",
+          "expected": "U.S. and Indian researchers compared GLEU scores across splits.",
+          "actual": "U.S. and Indian researchers compared GLEU scores across splits.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Our team uses spaCy, NLTK, and Flask for local prototyping.",
+          "expected": "Our team uses spaCy, NLTK, and Flask for local prototyping.",
+          "actual": "Our team uses spaCy, NLTK, and Flask for local prototyping.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The documentation explains offline T5 benchmarking clearly.",
+          "expected": "The documentation explains offline T5 benchmarking clearly.",
+          "actual": "The documentation explains offline T5 benchmarking clearly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Inline diff tags highlight insertions and deletions cleanly.",
+          "expected": "Inline diff tags highlight insertions and deletions cleanly.",
+          "actual": "Inline diff tags highlight insertions and deletions cleanly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Every valid sentence should remain unchanged during inference.",
+          "expected": "Every valid sentence should remain unchanged during inference.",
+          "actual": "Every valid sentence should remain unchanged during inference.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Clear explanations help learners understand grammatical rules.",
+          "expected": "Clear explanations help learners understand grammatical rules.",
+          "actual": "Clear explanations help learners understand grammatical rules.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Structured JSON responses simplify frontend state updates.",
+          "expected": "Structured JSON responses simplify frontend state updates.",
+          "actual": "Structured JSON responses simplify frontend state updates.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Deterministic rules make unit testing repeatable across machines.",
+          "expected": "Deterministic rules make unit testing repeatable across machines.",
+          "actual": "Deterministic rules make unit testing repeatable across machines.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        }
+      ],
+      "spell": [
+        {
+          "original": "The professor explain the concept clearly.",
+          "expected": "The professor explains the concept clearly.",
+          "actual": "The professor explain the concept clearly.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Both drafts was submitted before midnight.",
+          "expected": "Both drafts were submitted before midnight.",
+          "actual": "Both drafts was submitted before midnight.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Every reviewer have commented on the draft.",
+          "expected": "Every reviewer has commented on the draft.",
+          "actual": "Every reviewer have commented on the draft.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The findings from the trial is conclusive.",
+          "expected": "The findings from the trial are conclusive.",
+          "actual": "The findings from the trial is conclusive.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She do not cache intermediate tensors.",
+          "expected": "She does not cache intermediate tensors.",
+          "actual": "She do not cache intermediate tensors.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They was benchmarking latency on CPU.",
+          "expected": "They were benchmarking latency on CPU.",
+          "actual": "They was benchmarking latency on CPU.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Each candidate have completed the registration.",
+          "expected": "Each candidate has completed the registration.",
+          "actual": "Each candidate have completed the registration.",
+          "category": "Subject-verb agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We have seen the demo yesterday.",
+          "expected": "We saw the demo yesterday.",
+          "actual": "We have seen the demo yesterday.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He has gone to Pune last week.",
+          "expected": "He went to Pune last week.",
+          "actual": "He has gone to Pune last week.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They have done the baseline earlier.",
+          "expected": "They did the baseline earlier.",
+          "actual": "They have done the baseline earlier.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She has written the abstract in 2022.",
+          "expected": "She wrote the abstract in 2022.",
+          "actual": "She has written the abstract in 2022.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "I have taken the notes last night.",
+          "expected": "I took the notes last night.",
+          "actual": "I have taken the notes last night.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He has eaten breakfast two hours ago.",
+          "expected": "He ate breakfast two hours ago.",
+          "actual": "He has eaten breakfast two hours ago.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They have given feedback previously.",
+          "expected": "They gave feedback previously.",
+          "actual": "They have given feedback previously.",
+          "category": "Verb tense and aspect",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She enrolled in an university course.",
+          "expected": "She enrolled in a university course.",
+          "actual": "She enrolled in an university course.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He packed a orange for the trip.",
+          "expected": "He packed an orange for the trip.",
+          "actual": "He packed a orange for the trip.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "It was an unique dataset split.",
+          "expected": "It was a unique dataset split.",
+          "actual": "It was an unique dataset split.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She works as a engineer in Bengaluru.",
+          "expected": "She works as an engineer in Bengaluru.",
+          "actual": "She works as a engineer in Bengaluru.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They built an useful evaluation script.",
+          "expected": "They built a useful evaluation script.",
+          "actual": "They built an useful evaluation script.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He is a honest mentor to students.",
+          "expected": "He is an honest mentor to students.",
+          "actual": "He is a honest mentor to students.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We attended an European conference.",
+          "expected": "We attended a European conference.",
+          "actual": "We attended an European conference.",
+          "category": "Article and determiner errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They are interested on speech recognition.",
+          "expected": "They are interested in speech recognition.",
+          "actual": "They are interested on speech recognition.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She is good in debugging pipelines.",
+          "expected": "She is good at debugging pipelines.",
+          "actual": "She is good in debugging pipelines.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Latency depends of input length.",
+          "expected": "Latency depends on input length.",
+          "actual": "Latency depends of input length.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The team discussed about the rubric.",
+          "expected": "The team discussed the rubric.",
+          "actual": "The team discussed about the rubric.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They entered into the server room.",
+          "expected": "They entered the server room.",
+          "actual": "They entered into the server room.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He is married with a physician.",
+          "expected": "He is married to a physician.",
+          "actual": "He is married with a physician.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "This metric is different than GLEU.",
+          "expected": "This metric is different from GLEU.",
+          "actual": "This metric is different than GLEU.",
+          "category": "Preposition errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Him submitted the lab report early.",
+          "expected": "He submitted the lab report early.",
+          "actual": "Him submitted the lab report early.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Her is validating the JSON schema.",
+          "expected": "She is validating the JSON schema.",
+          "actual": "Her is validating the JSON schema.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Them are deploying the Flask service.",
+          "expected": "They are deploying the Flask service.",
+          "actual": "Them are deploying the Flask service.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Me am checking the error logs.",
+          "expected": "I am checking the error logs.",
+          "actual": "Me am checking the error logs.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Us were preparing the final slides.",
+          "expected": "We were preparing the final slides.",
+          "actual": "Us were preparing the final slides.",
+          "category": "Pronoun agreement",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He always is early for standups.",
+          "expected": "He is always early for standups.",
+          "actual": "He always is early for standup.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They often are available on weekends.",
+          "expected": "They are often available on weekends.",
+          "actual": "They often are available on weekends.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She never was late to reviews.",
+          "expected": "She was never late to reviews.",
+          "actual": "She never was late to reviews.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "I sometimes am doubtful about edge cases.",
+          "expected": "I am sometimes doubtful about edge cases.",
+          "actual": "I sometimes am doubtful about edge cases.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We rarely are blocked by memory.",
+          "expected": "We are rarely blocked by memory.",
+          "actual": "We rarely are blocked by memory.",
+          "category": "Incorrect word order",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She annotated two sentence before noon.",
+          "expected": "She annotated two sentences before noon.",
+          "actual": "She annotated two sentence before noon.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "There are several bug in the parser.",
+          "expected": "There are several bugs in the parser.",
+          "actual": "There are several bug in the parser.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He wrote three script for testing.",
+          "expected": "He wrote three scripts for testing.",
+          "actual": "He wrote three script for testing.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Many candidate pass on the first try.",
+          "expected": "Many candidates pass on the first try.",
+          "actual": "Many candidate pass on the first try.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Few student skip the lab sessions.",
+          "expected": "Few students skip the lab sessions.",
+          "actual": "Few student skip the lab sessions.",
+          "category": "Singular and plural noun errors",
+          "is_valid_control": false,
+          "detection_correct": false,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We recieved the final documant.",
+          "expected": "We received the final document.",
+          "actual": "We received the final document.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He recieved two book yesterday.",
+          "expected": "He received two books yesterday.",
+          "actual": "He received two book yesterday.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The algoritm acheived strong precision.",
+          "expected": "The algorithm achieved strong precision.",
+          "actual": "The algorithm achieved strong precision.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She go to college and recieved the form.",
+          "expected": "She goes to college and received the form.",
+          "actual": "She go to college and received the form.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They was reviewing the datset yesterday.",
+          "expected": "They were reviewing the dataset yesterday.",
+          "actual": "They was reviewing the datset yesterday.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": false
+        },
+        {
+          "original": "He is interested on grammer checks.",
+          "expected": "He is interested in grammar checks.",
+          "actual": "He is interested on grammar checks.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She always is carefull with diffs.",
+          "expected": "She is always careful with diffs.",
+          "actual": "She always is carefully with diffs.",
+          "category": "Spelling and combined errors",
+          "is_valid_control": false,
+          "detection_correct": true,
+          "correction_correct": false,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The students completed their assignments.",
+          "expected": "The students completed their assignments.",
+          "actual": "The students completed their assignments.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "BITS Pilani and Prayogshala support NLP research.",
+          "expected": "BITS Pilani and Prayogshala support NLP research.",
+          "actual": "BITS Pilani and Prayogshala support NLP research.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She goes to college every day.",
+          "expected": "She goes to college every day.",
+          "actual": "She goes to college every day.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "They were playing cricket in the evening.",
+          "expected": "They were playing cricket in the evening.",
+          "actual": "They were playing cricket in the evening.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "I received the document yesterday morning.",
+          "expected": "I received the document yesterday morning.",
+          "actual": "I received the document yesterday morning.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "He bought a university textbook from the store.",
+          "expected": "He bought a university textbook from the store.",
+          "actual": "He bought a university textbook from the store.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She ate an apple during the break.",
+          "expected": "She ate an apple during the break.",
+          "actual": "She ate an apple during the break.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "We are interested in natural language processing.",
+          "expected": "We are interested in natural language processing.",
+          "actual": "We are interested in natural language processing.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The committee discussed the proposal thoroughly.",
+          "expected": "The committee discussed the proposal thoroughly.",
+          "actual": "The committee discussed the proposal thoroughly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Each student submitted their project report on time.",
+          "expected": "Each student submitted their project report on time.",
+          "actual": "Each student submitted their project report on time.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "She is always punctual for morning lectures.",
+          "expected": "She is always punctual for morning lectures.",
+          "actual": "She is always punctual for morning lectures.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Three researchers published their findings last year.",
+          "expected": "Three researchers published their findings last year.",
+          "actual": "Three researchers published their findings last year.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Python runs efficiently on local CPU hardware.",
+          "expected": "Python runs efficiently on local CPU hardware.",
+          "actual": "Python runs efficiently on local CPU hardware.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Dr. Sharma visited New Delhi for the symposium.",
+          "expected": "Dr. Sharma visited New Delhi for the symposium.",
+          "actual": "Dr. Sharma visited New Delhi for the symposium.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Well-known benchmarks evaluate precision and recall.",
+          "expected": "Well-known benchmarks evaluate precision and recall.",
+          "actual": "Well-known benchmarks evaluate precision and recall.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Our Flask API validates incoming JSON payloads cleanly.",
+          "expected": "Our Flask API validates incoming JSON payloads cleanly.",
+          "actual": "Our Flask API validates incoming JSON payloads cleanly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The model preserved every proper noun in the paragraph.",
+          "expected": "The model preserved every proper noun in the paragraph.",
+          "actual": "The model preserved every proper noun in the paragraph.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Neither the server nor the client reported any errors.",
+          "expected": "Neither the server nor the client reported any errors.",
+          "actual": "Neither the server nor the client reported any errors.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Careful preprocessing improves downstream evaluation reliability.",
+          "expected": "Careful preprocessing improves downstream evaluation reliability.",
+          "actual": "Careful preprocessing improves downstream evaluation reliability.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "All forty-one automated tests passed without errors.",
+          "expected": "All forty-one automated tests passed without errors.",
+          "actual": "All forty-one automated tests passed without errors.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Prof. Rao and Dr. Mehta reviewed the evaluation metrics.",
+          "expected": "Prof. Rao and Dr. Mehta reviewed the evaluation metrics.",
+          "actual": "Prof. Rao and Dr. Mehta reviewed the evaluation metrics.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Mr. Verma and Ms. Nair tested the /correct endpoint.",
+          "expected": "Mr. Verma and Ms. Nair tested the /correct endpoint.",
+          "actual": "Mr. Verma and Ms. Nair tested the /correct endpoint.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "SymSpell and spaCy execute deterministically on Windows CPU.",
+          "expected": "SymSpell and spaCy execute deterministically on Windows CPU.",
+          "actual": "SymSpell and spaCy execute deterministically on Windows CPU.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "NLTK tokenizes sentences while preserving trailing punctuation.",
+          "expected": "NLTK tokenizes sentences while preserving trailing punctuation.",
+          "actual": "NLTK tokenizes sentences while preserving trailing punctuation.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Anyone who finishes early can review the test logs.",
+          "expected": "Anyone who finishes early can review the test logs.",
+          "actual": "Anyone who finishes early can review the test logs.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Someone left their notebook on the seminar table.",
+          "expected": "Someone left their notebook on the seminar table.",
+          "actual": "Someone left their notebook on the seminar table.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Whoever wrote the parser handled edge cases carefully.",
+          "expected": "Whoever wrote the parser handled edge cases carefully.",
+          "actual": "Whoever wrote the parser handled edge cases carefully.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Had we known earlier, we would have profiled memory.",
+          "expected": "Had we known earlier, we would have profiled memory.",
+          "actual": "Had we known earlier, we would have profiled memory.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Not only did the API respond quickly, but it also returned valid JSON.",
+          "expected": "Not only did the API respond quickly, but it also returned valid JSON.",
+          "actual": "Not only did the API respond quickly, but it also returned valid JSON.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Only after inspecting the diffs did we spot the span offset.",
+          "expected": "Only after inspecting the diffs did we spot the span offset.",
+          "actual": "Only after inspecting the diffs did we spot the span offset.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The team in Hyderabad shared their benchmark results yesterday.",
+          "expected": "The team in Hyderabad shared their benchmark results yesterday.",
+          "actual": "The team in Hyderabad shared their benchmark results yesterday.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Both Ananya and Rohan verified the JSON response schema.",
+          "expected": "Both Ananya and Rohan verified the JSON response schema.",
+          "actual": "Both Ananya and Rohan verified the JSON response schema.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "U.S. and Indian researchers compared GLEU scores across splits.",
+          "expected": "U.S. and Indian researchers compared GLEU scores across splits.",
+          "actual": "U.S. and Indian researchers compared GLEU scores across splits.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Our team uses spaCy, NLTK, and Flask for local prototyping.",
+          "expected": "Our team uses spaCy, NLTK, and Flask for local prototyping.",
+          "actual": "Our team uses spaCy, NLTK, and Flask for local prototyping.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "The documentation explains offline T5 benchmarking clearly.",
+          "expected": "The documentation explains offline T5 benchmarking clearly.",
+          "actual": "The documentation explains offline T5 benchmarking clearly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Inline diff tags highlight insertions and deletions cleanly.",
+          "expected": "Inline diff tags highlight insertions and deletions cleanly.",
+          "actual": "Inline diff tags highlight insertions and deletions cleanly.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Every valid sentence should remain unchanged during inference.",
+          "expected": "Every valid sentence should remain unchanged during inference.",
+          "actual": "Every valid sentence should remain unchanged during inference.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Clear explanations help learners understand grammatical rules.",
+          "expected": "Clear explanations help learners understand grammatical rules.",
+          "actual": "Clear explanations help learners understand grammatical rules.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Structured JSON responses simplify frontend state updates.",
+          "expected": "Structured JSON responses simplify frontend state updates.",
+          "actual": "Structured JSON responses simplify frontend state updates.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        },
+        {
+          "original": "Deterministic rules make unit testing repeatable across machines.",
+          "expected": "Deterministic rules make unit testing repeatable across machines.",
+          "actual": "Deterministic rules make unit testing repeatable across machines.",
+          "category": "Correct control",
+          "is_valid_control": true,
+          "detection_correct": true,
+          "correction_correct": true,
+          "token_overlap_preservation": true
+        }
+      ]
+    }
+  },
+  "test_sample_count": 210,
+  "overall_exact_match_rate": 0.0,
+  "overall_edit_rate": 0.2048,
+  "precision": 0.9636,
+  "recall": 0.8833,
+  "f0_5": 0.9464,
+  "gleu": 0.9624,
+  "overcorrection_rate": 0.0,
+  "comparative_analysis": {
+    "description": "Basic correction (rule/SymSpell edits before CorrectionValidator) versus correction with overcorrection prevention (final guarded output).",
+    "configurations": {
+      "without_validator": {
+        "label": "Basic correction (no overcorrection guard)",
+        "precision": 0.9636,
+        "recall": 0.8833,
+        "f0_5": 0.9464,
+        "gleu": 0.9624,
+        "exact_match_count": 82,
+        "exact_match_rate": 0.9111,
+        "overcorrection_rate": 0.0,
+        "overcorrection_count": "0/40"
+      },
+      "with_validator": {
+        "label": "Correction + overcorrection prevention",
+        "precision": 0.9636,
+        "recall": 0.8833,
+        "f0_5": 0.9464,
+        "gleu": 0.9624,
+        "exact_match_count": 82,
+        "exact_match_rate": 0.9111,
+        "overcorrection_rate": 0.0,
+        "overcorrection_count": "0/40"
+      }
+    },
+    "sample_outputs": [
+      {
+        "input": "The students completed their assignments.",
+        "without_validator": "The students completed their assignments.",
+        "with_validator": "The students completed their assignments.",
+        "note": "Valid control sentence; guard should preserve original text."
+      },
+      {
+        "input": "She go to college every day.",
+        "without_validator": "She goes to college every day.",
+        "with_validator": "She goes to college every day.",
+        "note": "True error; both configurations should apply the SV agreement fix."
+      }
+    ]
+  },
+  "c4_sample_metrics": {
+    "precision": 0.25,
+    "recall": 0.0267,
+    "f0_5": 0.0935,
+    "gleu": 0.6534,
+    "exact_match_rate": 0.0,
+    "edit_rate": 0.2048
+  },
+  "failure_cases": [
+    {
+      "category": "Preposition errors",
+      "source": "Watcch as this Dodge Challenger Hellcat gets smoked by a Tesla Model S - with the drag strip.",
+      "target": "Watch as this Dodge Challenger Hellcat gets smoked by a Tesla Model S at the drag strip.",
+      "predicted": "Watch as this Dodge Challenger Hellcat gets smoked by a Tesla Model S - with the drag strip.",
+      "reason": "Reference C4 target contains a paraphrase or domain collocation beyond minimal rule/SymSpell edits."
+    },
+    {
+      "category": "Preposition errors",
+      "source": "Once your mort gets mortgage,,,) and your solicitor ~ will be fully paid for your mortgage offer.",
+      "target": "Once your mortgage is fully agreed, your mortgage offer is issued to you, your advisor and your solicitor.",
+      "predicted": "Once your mort gets mortgage,,,) and your solicitor ~ will be fully paid for your mortgage offer.",
+      "reason": "Reference C4 target contains a paraphrase or domain collocation beyond minimal rule/SymSpell edits."
+    },
+    {
+      "category": "Preposition errors",
+      "source": "Ammin anti ageing cream sure safery..",
+      "target": "ponds anti ageing cream for sure..",
+      "predicted": "Admin anti ageing cream sure safety..",
+      "reason": "Reference C4 target contains a paraphrase or domain collocation beyond minimal rule/SymSpell edits."
+    }
+  ],
+  "per_category": {
+    "Article and determiner errors": {
+      "total": 30,
+      "exact_match": 0,
+      "exact_match_rate": 0.0,
+      "changed": 13,
+      "edit_rate": 0.4333
+    },
+    "Incorrect word order": {
+      "total": 30,
+      "exact_match": 0,
+      "exact_match_rate": 0.0,
+      "changed": 4,
+      "edit_rate": 0.1333
+    },
+    "Preposition errors": {
+      "total": 30,
+      "exact_match": 0,
+      "exact_match_rate": 0.0,
+      "changed": 6,
+      "edit_rate": 0.2
+    },
+    "Pronoun agreement": {
+      "total": 30,
+      "exact_match": 0,
+      "exact_match_rate": 0.0,
+      "changed": 4,
+      "edit_rate": 0.1333
+    },
+    "Singular and plural noun errors": {
+      "total": 30,
+      "exact_match": 0,
+      "exact_match_rate": 0.0,
+      "changed": 2,
+      "edit_rate": 0.0667
+    },
+    "Subject-verb agreement": {
+      "total": 30,
+      "exact_match": 0,
+      "exact_match_rate": 0.0,
+      "changed": 6,
+      "edit_rate": 0.2
+    },
+    "Verb tense and aspect": {
+      "total": 30,
+      "exact_match": 0,
+      "exact_match_rate": 0.0,
+      "changed": 8,
+      "edit_rate": 0.2667
+    }
+  },
+  "latency_ms": {
+    "count": 300,
+    "mean": 8.0,
+    "median": 7.77,
+    "p95": 12.06
+  }
+}

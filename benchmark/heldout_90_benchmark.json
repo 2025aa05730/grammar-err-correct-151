@@ -1,0 +1,547 @@
+{
+  "created_date": "2026-12-10",
+  "held_out_from_rule_tuning": true,
+  "description": "50 unseen error sentences across 7 grammar + spelling/combined categories and 40 valid control sentences.",
+  "sentences": [
+    {
+      "text": "The professor explain the concept clearly.",
+      "target": "The professor explains the concept clearly.",
+      "category": "Subject-verb agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "Both drafts was submitted before midnight.",
+      "target": "Both drafts were submitted before midnight.",
+      "category": "Subject-verb agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "Every reviewer have commented on the draft.",
+      "target": "Every reviewer has commented on the draft.",
+      "category": "Subject-verb agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "The findings from the trial is conclusive.",
+      "target": "The findings from the trial are conclusive.",
+      "category": "Subject-verb agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "She do not cache intermediate tensors.",
+      "target": "She does not cache intermediate tensors.",
+      "category": "Subject-verb agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "They was benchmarking latency on CPU.",
+      "target": "They were benchmarking latency on CPU.",
+      "category": "Subject-verb agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "Each candidate have completed the registration.",
+      "target": "Each candidate has completed the registration.",
+      "category": "Subject-verb agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "We have seen the demo yesterday.",
+      "target": "We saw the demo yesterday.",
+      "category": "Verb tense and aspect",
+      "is_valid_control": false
+    },
+    {
+      "text": "He has gone to Pune last week.",
+      "target": "He went to Pune last week.",
+      "category": "Verb tense and aspect",
+      "is_valid_control": false
+    },
+    {
+      "text": "They have done the baseline earlier.",
+      "target": "They did the baseline earlier.",
+      "category": "Verb tense and aspect",
+      "is_valid_control": false
+    },
+    {
+      "text": "She has written the abstract in 2022.",
+      "target": "She wrote the abstract in 2022.",
+      "category": "Verb tense and aspect",
+      "is_valid_control": false
+    },
+    {
+      "text": "I have taken the notes last night.",
+      "target": "I took the notes last night.",
+      "category": "Verb tense and aspect",
+      "is_valid_control": false
+    },
+    {
+      "text": "He has eaten breakfast two hours ago.",
+      "target": "He ate breakfast two hours ago.",
+      "category": "Verb tense and aspect",
+      "is_valid_control": false
+    },
+    {
+      "text": "They have given feedback previously.",
+      "target": "They gave feedback previously.",
+      "category": "Verb tense and aspect",
+      "is_valid_control": false
+    },
+    {
+      "text": "She enrolled in an university course.",
+      "target": "She enrolled in a university course.",
+      "category": "Article and determiner errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "He packed a orange for the trip.",
+      "target": "He packed an orange for the trip.",
+      "category": "Article and determiner errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "It was an unique dataset split.",
+      "target": "It was a unique dataset split.",
+      "category": "Article and determiner errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "She works as a engineer in Bengaluru.",
+      "target": "She works as an engineer in Bengaluru.",
+      "category": "Article and determiner errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "They built an useful evaluation script.",
+      "target": "They built a useful evaluation script.",
+      "category": "Article and determiner errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "He is a honest mentor to students.",
+      "target": "He is an honest mentor to students.",
+      "category": "Article and determiner errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "We attended an European conference.",
+      "target": "We attended a European conference.",
+      "category": "Article and determiner errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "They are interested on speech recognition.",
+      "target": "They are interested in speech recognition.",
+      "category": "Preposition errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "She is good in debugging pipelines.",
+      "target": "She is good at debugging pipelines.",
+      "category": "Preposition errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "Latency depends of input length.",
+      "target": "Latency depends on input length.",
+      "category": "Preposition errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "The team discussed about the rubric.",
+      "target": "The team discussed the rubric.",
+      "category": "Preposition errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "They entered into the server room.",
+      "target": "They entered the server room.",
+      "category": "Preposition errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "He is married with a physician.",
+      "target": "He is married to a physician.",
+      "category": "Preposition errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "This metric is different than GLEU.",
+      "target": "This metric is different from GLEU.",
+      "category": "Preposition errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "Him submitted the lab report early.",
+      "target": "He submitted the lab report early.",
+      "category": "Pronoun agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "Her is validating the JSON schema.",
+      "target": "She is validating the JSON schema.",
+      "category": "Pronoun agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "Them are deploying the Flask service.",
+      "target": "They are deploying the Flask service.",
+      "category": "Pronoun agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "Me am checking the error logs.",
+      "target": "I am checking the error logs.",
+      "category": "Pronoun agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "Us were preparing the final slides.",
+      "target": "We were preparing the final slides.",
+      "category": "Pronoun agreement",
+      "is_valid_control": false
+    },
+    {
+      "text": "He always is early for standups.",
+      "target": "He is always early for standups.",
+      "category": "Incorrect word order",
+      "is_valid_control": false
+    },
+    {
+      "text": "They often are available on weekends.",
+      "target": "They are often available on weekends.",
+      "category": "Incorrect word order",
+      "is_valid_control": false
+    },
+    {
+      "text": "She never was late to reviews.",
+      "target": "She was never late to reviews.",
+      "category": "Incorrect word order",
+      "is_valid_control": false
+    },
+    {
+      "text": "I sometimes am doubtful about edge cases.",
+      "target": "I am sometimes doubtful about edge cases.",
+      "category": "Incorrect word order",
+      "is_valid_control": false
+    },
+    {
+      "text": "We rarely are blocked by memory.",
+      "target": "We are rarely blocked by memory.",
+      "category": "Incorrect word order",
+      "is_valid_control": false
+    },
+    {
+      "text": "She annotated two sentence before noon.",
+      "target": "She annotated two sentences before noon.",
+      "category": "Singular and plural noun errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "There are several bug in the parser.",
+      "target": "There are several bugs in the parser.",
+      "category": "Singular and plural noun errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "He wrote three script for testing.",
+      "target": "He wrote three scripts for testing.",
+      "category": "Singular and plural noun errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "Many candidate pass on the first try.",
+      "target": "Many candidates pass on the first try.",
+      "category": "Singular and plural noun errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "Few student skip the lab sessions.",
+      "target": "Few students skip the lab sessions.",
+      "category": "Singular and plural noun errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "We recieved the final documant.",
+      "target": "We received the final document.",
+      "category": "Spelling and combined errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "He recieved two book yesterday.",
+      "target": "He received two books yesterday.",
+      "category": "Spelling and combined errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "The algoritm acheived strong precision.",
+      "target": "The algorithm achieved strong precision.",
+      "category": "Spelling and combined errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "She go to college and recieved the form.",
+      "target": "She goes to college and received the form.",
+      "category": "Spelling and combined errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "They was reviewing the datset yesterday.",
+      "target": "They were reviewing the dataset yesterday.",
+      "category": "Spelling and combined errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "He is interested on grammer checks.",
+      "target": "He is interested in grammar checks.",
+      "category": "Spelling and combined errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "She always is carefull with diffs.",
+      "target": "She is always careful with diffs.",
+      "category": "Spelling and combined errors",
+      "is_valid_control": false
+    },
+    {
+      "text": "The students completed their assignments.",
+      "target": "The students completed their assignments.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "BITS Pilani and Prayogshala support NLP research.",
+      "target": "BITS Pilani and Prayogshala support NLP research.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "She goes to college every day.",
+      "target": "She goes to college every day.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "They were playing cricket in the evening.",
+      "target": "They were playing cricket in the evening.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "I received the document yesterday morning.",
+      "target": "I received the document yesterday morning.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "He bought a university textbook from the store.",
+      "target": "He bought a university textbook from the store.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "She ate an apple during the break.",
+      "target": "She ate an apple during the break.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "We are interested in natural language processing.",
+      "target": "We are interested in natural language processing.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "The committee discussed the proposal thoroughly.",
+      "target": "The committee discussed the proposal thoroughly.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Each student submitted their project report on time.",
+      "target": "Each student submitted their project report on time.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "She is always punctual for morning lectures.",
+      "target": "She is always punctual for morning lectures.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Three researchers published their findings last year.",
+      "target": "Three researchers published their findings last year.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Python runs efficiently on local CPU hardware.",
+      "target": "Python runs efficiently on local CPU hardware.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Dr. Sharma visited New Delhi for the symposium.",
+      "target": "Dr. Sharma visited New Delhi for the symposium.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Well-known benchmarks evaluate precision and recall.",
+      "target": "Well-known benchmarks evaluate precision and recall.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Our Flask API validates incoming JSON payloads cleanly.",
+      "target": "Our Flask API validates incoming JSON payloads cleanly.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "The model preserved every proper noun in the paragraph.",
+      "target": "The model preserved every proper noun in the paragraph.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Neither the server nor the client reported any errors.",
+      "target": "Neither the server nor the client reported any errors.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Careful preprocessing improves downstream evaluation reliability.",
+      "target": "Careful preprocessing improves downstream evaluation reliability.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "All forty-one automated tests passed without errors.",
+      "target": "All forty-one automated tests passed without errors.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Prof. Rao and Dr. Mehta reviewed the evaluation metrics.",
+      "target": "Prof. Rao and Dr. Mehta reviewed the evaluation metrics.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Mr. Verma and Ms. Nair tested the /correct endpoint.",
+      "target": "Mr. Verma and Ms. Nair tested the /correct endpoint.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "SymSpell and spaCy execute deterministically on Windows CPU.",
+      "target": "SymSpell and spaCy execute deterministically on Windows CPU.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "NLTK tokenizes sentences while preserving trailing punctuation.",
+      "target": "NLTK tokenizes sentences while preserving trailing punctuation.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Anyone who finishes early can review the test logs.",
+      "target": "Anyone who finishes early can review the test logs.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Someone left their notebook on the seminar table.",
+      "target": "Someone left their notebook on the seminar table.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Whoever wrote the parser handled edge cases carefully.",
+      "target": "Whoever wrote the parser handled edge cases carefully.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Had we known earlier, we would have profiled memory.",
+      "target": "Had we known earlier, we would have profiled memory.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Not only did the API respond quickly, but it also returned valid JSON.",
+      "target": "Not only did the API respond quickly, but it also returned valid JSON.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Only after inspecting the diffs did we spot the span offset.",
+      "target": "Only after inspecting the diffs did we spot the span offset.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "The team in Hyderabad shared their benchmark results yesterday.",
+      "target": "The team in Hyderabad shared their benchmark results yesterday.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Both Ananya and Rohan verified the JSON response schema.",
+      "target": "Both Ananya and Rohan verified the JSON response schema.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "U.S. and Indian researchers compared GLEU scores across splits.",
+      "target": "U.S. and Indian researchers compared GLEU scores across splits.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Our team uses spaCy, NLTK, and Flask for local prototyping.",
+      "target": "Our team uses spaCy, NLTK, and Flask for local prototyping.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "The documentation explains offline T5 benchmarking clearly.",
+      "target": "The documentation explains offline T5 benchmarking clearly.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Inline diff tags highlight insertions and deletions cleanly.",
+      "target": "Inline diff tags highlight insertions and deletions cleanly.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Every valid sentence should remain unchanged during inference.",
+      "target": "Every valid sentence should remain unchanged during inference.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Clear explanations help learners understand grammatical rules.",
+      "target": "Clear explanations help learners understand grammatical rules.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Structured JSON responses simplify frontend state updates.",
+      "target": "Structured JSON responses simplify frontend state updates.",
+      "category": "Correct control",
+      "is_valid_control": true
+    },
+    {
+      "text": "Deterministic rules make unit testing repeatable across machines.",
+      "target": "Deterministic rules make unit testing repeatable across machines.",
+      "category": "Correct control",
+      "is_valid_control": true
+    }
+  ]
+}
