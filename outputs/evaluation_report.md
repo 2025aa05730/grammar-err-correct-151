@@ -31,8 +31,9 @@ Basic correction (rule/SymSpell edits before CorrectionValidator) versus correct
 - **Latency (ms/sentence):** mean=8.0 ms, median=7.77 ms, p95=12.06 ms
 
 ## 4. Sample Failure Cases (Error Analysis)
-| Category | Source | Reference Target | Predicted Output | Notes |
-|---|---|---|---|---|
-| Preposition errors | Watcch as this Dodge Challenger Hellcat gets smoked by a Tesla Model S - with the drag strip. | Watch as this Dodge Challenger Hellcat gets smoked by a Tesla Model S at the drag strip. | Watch as this Dodge Challenger Hellcat gets smoked by a Tesla Model S - with the drag strip. | Reference C4 target contains a paraphrase or domain collocation beyond minimal rule/SymSpell edits. |
-| Preposition errors | Once your mort gets mortgage,,,) and your solicitor ~ will be fully paid for your mortgage offer. | Once your mortgage is fully agreed, your mortgage offer is issued to you, your advisor and your solicitor. | Once your mort gets mortgage,,,) and your solicitor ~ will be fully paid for your mortgage offer. | Reference C4 target contains a paraphrase or domain collocation beyond minimal rule/SymSpell edits. |
-| Preposition errors | Ammin anti ageing cream sure safery.. | ponds anti ageing cream for sure.. | Admin anti ageing cream sure safety.. | Reference C4 target contains a paraphrase or domain collocation beyond minimal rule/SymSpell edits. |
+| Failure Type | Source | Expected | Actual / Notes |
+|---|---|---|---|
+| Grammatical error not detected | The professor explain the concept clearly. | ...explains... | Left as explain (noun-subject SV gap). |
+| Incorrect / meaning-changing correction | She always is carefull with diffs. | She is always careful with diffs. | Word order fixed, but SymSpell chose carefully instead of careful. |
+| Unnecessary correction (historical valid control) | NLTK tokenizes sentences while preserving trailing punctuation. | Unchanged | Before dictionary fix: tokenizes → tokenized. Now blocked (0/40). |
+| C4 paraphrase mismatch | Ammin anti ageing cream sure safery.. | ponds anti ageing cream for sure.. | C4 target rewrites brand/collocation beyond minimal edits. |

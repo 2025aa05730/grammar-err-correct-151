@@ -18,15 +18,11 @@ preprocessing
 reprocessing
 tokenized
 tokenization
+tokenizes
+frontend
 evaluation
 symposium
 algorithm
 document
 assignments
 research
-
-tokenizes
-frontend
-
-tokenizes
-frontend
